@@ -1,0 +1,13 @@
+{
+    "notes":[
+        {
+            "id":1,
+            "title":"exemple de note",
+            "content":"ceci est le contenu de la note.",
+            "tags":["important","react"],
+            "date":"31/07/2025",
+            "isPinned":false
+        }
+    ]
+}
+

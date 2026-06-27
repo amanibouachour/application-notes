@@ -1,0 +1,31 @@
+.profile-container {
+  display: flex;
+  flex-direction:column;
+  justify-content: center;
+  gap: 10px;
+  padding: 2px;
+  background-color: #2B85FF;
+  border-radius: 8px;
+}
+.initials-circle {
+  width: 40px;
+  height: 40px;
+  background-color: #7d73ca;
+  color: black;
+  font-weight: bold;
+  font-size: 14px;
+  display: flex;
+  justify-content: center;
+  border-radius: 50%;
+}
+.profil-text  {
+  font-size: 17px;
+  background-color:#7d6df9 ;
+  border: none;
+  color: blue;
+  cursor: pointer;
+  padding: 0;
+}
+.profil-text:hover {
+  color: darkblue;
+}
